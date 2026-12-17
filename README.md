@@ -64,3 +64,9 @@ python scripts/render_evidence_page.py
 python scripts/profile_evidence_tables.py
 python scripts/render_table_profiles.py
 ```
+
+## Independent literature context (2026-12-17)
+
+The broader ERS study, *Early Release Science of the exoplanet WASP-39b with JWST NIRSpec G395H*, [Nature (2023), DOI 10.1038/s41586-022-05591-3](https://doi.org/10.1038/s41586-022-05591-3), provides the wider 3–5 micron atmospheric spectrum and model interpretation. It is related evidence from the same observing program, not an independent transit. The Grant et al. sub-band contrast and this repository's reproduction must not be combined with the broader paper as independent detection significances. A useful next test is a covariance-aware contrast using wavelength-block resampling or the reduction covariance where released, explicitly separating model-selected bands from blind searches. No new abundance inference is made.
+
+Source records screened 2026-12-17; AI-assisted annotation; no new numerical result.
